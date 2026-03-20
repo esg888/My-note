@@ -19,10 +19,10 @@ import com.example.mynote.domain.DiaryRepository
 import com.example.mynote.domain.DiskRepository
 import com.example.mynote.domain.SyncManager
 import com.example.mynote.presentation.screens.EditEntryScreen
-import com.example.mynote.presentation.screens.MainScreen
 import com.example.mynote.presentation.viewmodel.EditEntryViewModel
 import com.example.mynote.presentation.viewmodel.MainViewModel
 import kotlinx.coroutines.launch
+import com.example.mynote.presentation.screens.MainScreen
 
 class MainActivity : ComponentActivity() {
 

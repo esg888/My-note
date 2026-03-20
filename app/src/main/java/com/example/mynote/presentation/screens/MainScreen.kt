@@ -11,16 +11,15 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.dp
-import androidx.lifecycle.viewmodel.compose.viewModel
 import com.example.mynote.data.local.DiaryEntry
 import com.example.mynote.presentation.viewmodel.MainViewModel
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun MainScreen(
-    viewModel: MainViewModel = viewModel(),
+    viewModel: MainViewModel,
     onNavigateToEdit: (Long?) -> Unit,
-    onAuthClick: () -> Unit   // действие для входа через Яндекс
+    onAuthClick: () -> Unit
 ) {
     val entries by viewModel.entries.collectAsState()
 

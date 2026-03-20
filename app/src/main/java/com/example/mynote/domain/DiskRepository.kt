@@ -1,5 +1,6 @@
 package com.example.mynote.domain
 
+import com.example.mynote.data.local.DiaryEntry
 import com.example.mynote.data.remote.DiskApiClient
 import com.example.mynote.data.remote.YandexDiskApi
 import okhttp3.MediaType.Companion.toMediaType
